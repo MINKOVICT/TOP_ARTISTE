@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>TOP 5 des meilleures actrices</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Lobster&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>TOP 5 des meilleures actrices</h1>
+    </header>
+
+    <!-- DESKTOP VERSION -->
+    <section id="main-menu" class="desktop-only">
+        <ul>
+            <li>
+                <div id="part1" class="images">
+                    <div class="bw"></div>
+                    <div class="color"></div>
+                </div>
+                <div class="description">
+                    <h2>Scarlett<br>Johansson</h2>
+                    <h3>Ses meilleurs films</h3>
+                    <p>Lucy</p>
+                    <p>The Island</p>
+                    <p>Lost In Translation</p>
+                </div>
+            </li>
+            <li>
+                <div id="part2" class="images">
+                    <div class="bw"></div>
+                    <div class="color"></div>
+                </div>
+                <div class="description">
+                    <h2>Natalie<br>Portman</h2>
+                    <h3>Ses meilleurs films</h3>
+                    <p>Black Swan</p>
+                    <p>Star Wars</p>
+                    <p>Leon</p>
+                </div>
+            </li>
+            <li>
+                <div id="part3" class="images">
+                    <div class="bw"></div>
+                    <div class="color"></div>
+                </div>
+                <div class="description">
+                    <h2>Jessica<br>Alba</h2>
+                    <h3>Ses meilleurs films</h3>
+                    <p>Awake</p>
+                    <p>Sin City</p>
+                    <p>Fantastic Four</p>
+                </div>
+            </li>
+            <li>
+                <div id="part4" class="images">
+                    <div class="bw"></div>
+                    <div class="color"></div>
+                </div>
+                <div class="description">
+                    <h2>Rachel<br>Mc Adams</h2>
+                    <h3>Ses meilleurs films</h3>
+                    <p>The Notebook</p>
+                    <p>The Vow</p>
+                    <p>The Time Traveler's Wife</p>
+                </div>
+            </li>
+            <li>
+                <div id="part5" class="images">
+                    <div class="bw"></div>
+                    <div class="color"></div>
+                </div>
+                <div class="description">
+                    <h2>Marion<br>Cotillard</h2>
+                    <h3>Ses meilleurs films</h3>
+                    <p>Jeux d'enfants</p>
+                    <p>Les petits Mouchoirs</p>
+                    <p>Inception</p>
+                </div>
+            </li>
+        </ul>
+    </section>
+
+    <!-- NAVIGATION BUTTONS (desktop) -->
+    <section id="buttons-menu" class="desktop-only">
+        <ul>
+            <li class="button">Scarlett<br>Johansson</li>
+            <li class="button">Natalie<br>Portman</li>
+            <li class="button">Jessica<br>Alba</li>
+            <li class="button">Rachel<br>Mc Adams</li>
+            <li class="button">Marion<br>Cotillard</li>
+        </ul>
+    </section>
+
+    <!-- MOBILE VERSION -->
+    <section id="mobile-menu" class="mobile-only">
+        <div class="mobile-cards">
+
+            <div class="mobile-card" data-index="0">
+                <div class="card-image">
+                    <div class="card-bw" style="background-position: 0 0;"></div>
+                    <div class="card-color" style="background-position: 0 0;"></div>
+                    <div class="card-overlay">
+                        <h2>Scarlett<br>Johansson</h2>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Ses meilleurs films</h3>
+                    <ul class="film-list">
+                        <li>Lucy</li>
+                        <li>The Island</li>
+                        <li>Lost In Translation</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-card" data-index="1">
+                <div class="card-image">
+                    <div class="card-bw" style="background-position: -140px 0;"></div>
+                    <div class="card-color" style="background-position: -140px 0;"></div>
+                    <div class="card-overlay">
+                        <h2>Natalie<br>Portman</h2>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Ses meilleurs films</h3>
+                    <ul class="film-list">
+                        <li>Black Swan</li>
+                        <li>Star Wars</li>
+                        <li>Leon</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-card" data-index="2">
+                <div class="card-image">
+                    <div class="card-bw" style="background-position: -280px 0;"></div>
+                    <div class="card-color" style="background-position: -280px 0;"></div>
+                    <div class="card-overlay">
+                        <h2>Jessica<br>Alba</h2>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Ses meilleurs films</h3>
+                    <ul class="film-list">
+                        <li>Awake</li>
+                        <li>Sin City</li>
+                        <li>Fantastic Four</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-card" data-index="3">
+                <div class="card-image">
+                    <div class="card-bw" style="background-position: -420px 0;"></div>
+                    <div class="card-color" style="background-position: -420px 0;"></div>
+                    <div class="card-overlay">
+                        <h2>Rachel<br>Mc Adams</h2>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Ses meilleurs films</h3>
+                    <ul class="film-list">
+                        <li>The Notebook</li>
+                        <li>The Vow</li>
+                        <li>The Time Traveler's Wife</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-card" data-index="4">
+                <div class="card-image">
+                    <div class="card-bw" style="background-position: -560px 0;"></div>
+                    <div class="card-color" style="background-position: -560px 0;"></div>
+                    <div class="card-overlay">
+                        <h2>Marion<br>Cotillard</h2>
+                    </div>
+                </div>
+                <div class="card-info">
+                    <h3>Ses meilleurs films</h3>
+                    <ul class="film-list">
+                        <li>Jeux d'enfants</li>
+                        <li>Les petits Mouchoirs</li>
+                        <li>Inception</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+</html>
